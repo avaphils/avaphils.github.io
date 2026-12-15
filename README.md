@@ -43,7 +43,7 @@ body {
 
 Welcome to my own escape.</p>
   
-<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ae07cc2ba4b6c721e903850d4b3fd5410549e23f/2.jpeg" alt="2.jpeg" width="700" height="700">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ae07cc2ba4b6c721e903850d4b3fd5410549e23f/2.jpeg" alt="2.jpeg" width="900" height="800">
 
 
    
