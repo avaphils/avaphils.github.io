@@ -37,7 +37,7 @@ body {
 <body>
 <br>
 <body>  
-<p style="font-family:courier;">...Hello it's me Ava! I am twenty one year old photographer who loves all things colorful and interpersonal. My main focus in my work is the adaptation of color and how it affects the viewer, because the world is filled with nothing but its shiny saturation. I grew up on various islands in Maine surrounded by the ocean and all of the imagination one could hold in their mind. I like to believe that its carried through my work while staying true to the dark parts od my grown up life. I am a little influenced, or more so under the influence of what surrounds my daily life and I think that shines through with how I communicate and create. If you are an artist who loves an overdose of color with a little bit of existential crisis mixed in I believe we could get along quite nicely! It is a pleasure to meet you!  </p>
+<p style="font-family:courier;">...Hello it's me Ava! I am twenty one year old photographer who loves all things colorful and interpersonal. My main focus in my work is the adaptation of color and how it affects the viewer, because the world is filled with nothing but its shiny saturation. I grew up on various islands in Maine surrounded by the ocean and all of the imagination one could hold in their mind. I like to believe that its carried through my work while staying true to the dark parts od my grown up life. I am a little influenced, or more so under the influence of what surrounds my daily life and I think that shines through with how I communicate and create. If you are an artist who loves an overdose of color with a little bit of existential crisis mixed in I believe we could get along quite nicely! I find that I mostly my art is create through the typical means of photoshop and color manipulation, however I do love to dabble with book arts with my photographic work. The passion in creation for me is how diverse color is for every individual, and the way we internalize our own color palettes.</p>
   
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ae07cc2ba4b6c721e903850d4b3fd5410549e23f/2.jpeg" alt="2.jpeg" width="900" height="800">
 
@@ -108,5 +108,5 @@ Welcome to my own escape.</p>
 <body>
 
 
-<img src="https://github.com/user-attachments/assets/bb3759c0-ef63-4389-bd31-f4b4bc055269/?raw=true" alt="mug 2" width="1100" height="900"> 
+<img src="" alt="mug 2" width="1100" height="900"> 
 
