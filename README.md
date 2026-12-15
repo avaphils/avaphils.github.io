@@ -58,31 +58,31 @@ Welcome to my own escape.</p>
 <h2 Pstyle="font-family:verdana;">CV</h2>
  
 
-<br>
-
-
-
 <body>
 <body>
 <br>
 <body>
 <p style="font-family:courier;">-----------Ava Philbrook---------------
-
+<br>
 ava.philbrookk@gmail.com | (207) 479 - 2073 
-
+<br>
 Education
+<br>	
 Bachelor of Arts (B.A), Art and Entrepreneurship Studies, Photography and Digital Art, University of Southern Maine, 2027
-
+<br>
 Awards
+<br>
 University of Southern Maine, Deans List, 2024-2026
 Worthington Scholarship, 2023-2027
-
+<br>
 Exhibitions 
+<br>
 “PinHoles” MDI High School, Criterion Theatre Bar Harbor ME, 2023
 The 2026 USM Juried Show, Gorham ME, 2026
 “Spooky, Scary Collections”, Osher Map Library, Portland ME,2026
-
+<br>
 Jobs
+<br>
 The 1932 Criterion Theatre, House Manager, 2021-Present
 Social Media Manager, University of Southern Maine, 2026-Present
 Cross Insurance Center Arena, Concession Manger, 2026-Present
