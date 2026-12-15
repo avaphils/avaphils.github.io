@@ -69,18 +69,23 @@ Bachelor of Arts (B.A), Art and Entrepreneurship Studies, Photography and Digita
 Awards
 <br>
 University of Southern Maine, Deans List, 2024-2026
+<br>
 Worthington Scholarship, 2023-2027
 <br>
 Exhibitions 
 <br>
-“PinHoles” MDI High School, Criterion Theatre Bar Harbor ME, 2023
+“PinHoles” MDI High School, 
+	<br>
 The 2026 USM Juried Show, Gorham ME, 2026
+	<br>
 “Spooky, Scary Collections”, Osher Map Library, Portland ME,2026
 <br>
 Jobs
 <br>
 The 1932 Criterion Theatre, House Manager, 2021-Present
+	<br>
 Social Media Manager, University of Southern Maine, 2026-Present
+	<br>
 Cross Insurance Center Arena, Concession Manger, 2026-Present
 </p>
 <html>
