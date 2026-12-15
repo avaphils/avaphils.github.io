@@ -62,16 +62,35 @@ Welcome to my own escape.</p>
 
 
 
-<a href="https://drive.google.com/file/d/1Cw-y7iFj0oB5R3YwvDvowpiesuzqGTDk/view?usp=sharing">"Project File: Number Two"</a>
+<a href="https://drive.google.com/file/d/1Cw-y7iFj0oB5R3YwvDvowpiesuzqGTDk/view?usp=sharing">"CV"</a>
 <body>
 <body>
 <br>
 <body>
-<p style="font-family:courier;">This project brought a lot of childlike wonder and whimsy back into my life and I genuinely had such a funtime producing and creating these two abstract worlds. I take a lot of inspiration from my surroundings and personal experiences when it comes to creating my own version of a utopia. I grew up in a christian household that centered around the idea of eternal protection, especially in your youth. My mother always explained to me that somewhere in the stars there was an angel watching over you, observing your movements and always making sure where you are is where you need to be. In my mind this translated into a beautiful park somewhere far away in the galaxy, the stars beaming on you while you run around innocently with your friends and family. I knew I also wanted to incorporate the planet Saturn into my piece because it was the first tattoo I have ever gotten. I hold the universe in the palm of my hand, just as children do. If I was to improve upon my project though, I'd definitely take some more time when it comes to the physical editing of putting an object within a new space. In my second image, I would add some shadows underneath of the people to really enhance the idea that they are in the physical space. I'd use a light burning tool in order to create some subtle shadows. I'd also edit the lighting a bit more to give it an authentic darkness to the atmosphere, seeing as they are in deep space. In my first image, I'd edit my angel to be more overbearing and give it center stage attention. I was very caught up in the idea of adding more and more, rather than focusing on a few details in order to create a cohesive photo. It was extremely fun to look up different creatures and other various objects in PDF finder, however I should draw more of a line between adding and creating. Overall I had such a fun time with this project and I believe as a photographer it is so important to learn how to manipulate and create new images using pre-existing images. It opens your mind to a whole new level of photography and breaks the boundaries of what reality can be in photographs.</p>
+<p style="font-family:courier;">Ava Philbrook
+—----------------------------------------------------------------------------------------------------------------------------
+ava.philbrookk@gmail.com
+(207) 479 - 2073 
+Education
+Bachelor of Arts (B.A), Art and Entrepreneurship Studies, Photography and Digital Art, University of Southern Maine, 2027
+
+Awards
+University of Southern Maine, Deans List, 2024-2026
+Worthington Scholarship, 2023-2027
+
+Exhibitions 
+“PinHoles” MDI High School, Criterion Theatre Bar Harbor ME, 2023
+The 2026 USM Juried Show, Gorham ME, 2026
+“Spooky, Scary Collections”, Osher Map Library, Portland ME,2026
+
+Jobs
+The 1932 Criterion Theatre, House Manager, 2021-Present
+Social Media Manager, University of Southern Maine, 2026-Present
+Cross Insurance Center Arena, Concession Manger, 2026-Present
+</p>
 <html>
 <body>
- <img src="https://github.com/user-attachments/assets/ee619411-d83a-4c2c-99d4-ef6493e33371/?raw=true" alt="photoshop" width="1000" height="800"> 
- <img src="https://github.com/user-attachments/assets/9f63f596-46af-4267-ba7c-2ae2b28b7fad/?raw=true" alt="photoshop project" width="1000" height="800">
+ 
 
 
 
