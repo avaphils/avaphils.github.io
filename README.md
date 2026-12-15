@@ -55,14 +55,13 @@ Welcome to my own escape.</p>
 </html>
 
 
-<h2 Pstyle="font-family:verdana;">Project Two: Photoshop</h2>
-<a href="https://drive.google.com/file/d/1WQQMbLCy74J4eDpNn1eDMmiDZ_BCh1oe/view?usp=sharing" target="_blank">"Project File: Number One"</a> 
+<h2 Pstyle="font-family:verdana;">CV</h2>
+ 
 
 <br>
 
 
 
-<a href="https://drive.google.com/file/d/1Cw-y7iFj0oB5R3YwvDvowpiesuzqGTDk/view?usp=sharing">"CV"</a>
 <body>
 <body>
 <br>
