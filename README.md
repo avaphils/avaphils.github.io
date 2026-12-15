@@ -109,4 +109,6 @@ Welcome to my own escape.</p>
 
 
 <img src="https://github.com/avaphils/avaphils.github.io/blob/0219513eb9a3b187285498209eba20e9a0d11704/FINAL%20WORK%20CORRECT%20SIZE/_MG_9266-Edit-2.png" alt="FINAL WORK CORRECT SIZE/_MG_9266-Edit-2.png" width="800" height="900"> 
-
+<img src="" alt="" width="800" height="900">
+<img src="" alt="" width="800" height="900">
+<img src="" alt="" width="800" height="900">
