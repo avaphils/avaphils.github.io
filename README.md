@@ -66,10 +66,9 @@ Welcome to my own escape.</p>
 <body>
 <br>
 <body>
-<p style="font-family:courier;">Ava Philbrook
-—----------------------------------------------------------------------------------------------------------------------------
-ava.philbrookk@gmail.com
-(207) 479 - 2073 
+<p style="font-family:courier;">-----------Ava Philbrook---------------
+ava.philbrookk@gmail.com | (207) 479 - 2073 
+
 Education
 Bachelor of Arts (B.A), Art and Entrepreneurship Studies, Photography and Digital Art, University of Southern Maine, 2027
 
