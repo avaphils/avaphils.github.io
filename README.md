@@ -23,7 +23,7 @@ body {
 <body>
 
 <div class="header">
-  <h1>Ava's Ditgial Art Portfolio</h1>
+  <h1>Ava Philbrook: 471 Final Portfolio</h1>
 </div>
 <html>
 <head>
@@ -32,12 +32,16 @@ body {
 <body>
 <body>
 <html>
-<h2 Pstyle="font-family:verdana;">Project One: Graphic Desgin</h2>
+<h2 Pstyle="font-family:verdana;">Artist Statement</h2>
 <a href="https://drive.google.com/file/d/1YTUYH-N2BooDLMKsyp_j5NkVUcXX4MdB/view?usp=sharing" target="_blank">AI Illustrator File</a>
 <body>
 <br>
 <body>  
-<p style="font-family:courier;">While designing a logo for the Southworth Planetarium I was very inspired by my own childhood. Our middle school used to be partners with a local planetarium, we’d frequently take various trips there for our astronomy portion of science class. It was one of my favorite memories from childhood and it opened my eyes to a different way of learning. It's so beneficial for children, especially young girls to be exposed to different types of fields such as astronomy, in real world scenarios. I took a deep dive through the different shows that the planetarium is currently offering and noticed that almost, if not all, were targeted for a younger audience. Seeing as Southworth reflected my own thoughts, the first idea that came to mind for the design of their logo would include a curious girl. Playing with this idea of youth I thought it would be most effective to create a logo that almost had an obvious meaning. Scrolling through The university’s branding page I recognized a pattern of, “simplicity does more”, in terms of consumer loyalty and recognition. In terms of physical location, I wanted to incorporate the pre-existing branding while adding a personal flare that is relatable to a general audience. Husky pride takes high in the sky!</p>
+<p style="font-family:courier;">Photography’s origin has always been centered around one never ending debate. That is  whether it's considered a strictly mechanical form of technology or one’s truest reflection of artistic expression. It’s been debated for centuries, however it will never have one conclusive answer, because it is simply just an object we have decided its value for. Within my own practice of photographic work, I have taken this over played out debate and applied it to my ideology on the roller coaster turbulence that is addiction. Addiction within the confines of societal understanding can be categorized into two separate sparks of debate. The first argument, and most agreed upon universally, is the ugly. Arguments, depressive episodes, and zombie-like features seemingly take full control of somebody we once knew so near and dear to our heart. We see them as someone less, even if we recognize the struggles that had gotten them to this point. On the other end of the pentelgem, we are presented with the unspoken argument; that is our romanization. Euphoria, “The college days”, Escapism, are just a few of our modern terms that describe our line when it comes to what addiction can present itself as. It is socially okay, as long as you have glitter under your eye and you reach a specific social class. 
+	For my exhibition I took both sides of the photographical spectrum and addictions viewpoints and collided them into a collection of what these ideas would fester into for a visual appearance. The colors of the atmosphere that surrounds them is what determines their fate within the debate of ugly or romantic addict. As an addict myself, I find that my addiction festers as both a positive, colorful outlook on the world where it tethers my social life and sanity together. At the same time however it's dark and cruel, it fully engulfs me such as the darkness that takes over for sun in the depths of the forest. Sometimes the positivity overdoses my outlook into reality and the color bleeds into my perception of what is truly good or bad for me. While inherently being an addict isn’t something to strive for, it is a disease that is overlooked for what it does for the host. I am not here to demonize nor support addiction, simply to expose what it does for the addict, because simply choosing to stop something isn't black and white. Sometimes we find a community we don't want to stray from, sometimes it fills the void we’ve been looking for. Overall we are more than what we do and don't do, we are who we find ourselves to be and what we truly need for ourselves. Sometimes that means you must find your escape and simmer in it, view it, and cherish it for what it has given from you and reflect what it has taken from you. 
+
+
+Welcome to my own escape.</p>
   
 <img src="https://github.com/user-attachments/assets/21ec3ad7-4408-4deb-8d66-4b11eabf9114/?raw=true" alt="plant logo" width="700" height="700">
 
