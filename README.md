@@ -32,16 +32,12 @@ body {
 <body>
 <body>
 <html>
-<h2 Pstyle="font-family:verdana;">Artist Statement</h2>
+<h2 Pstyle="font-family:verdana;">Who is Ava Philbrook?</h2>
 <a href="https://github.com/avaphils/avaphils.github.io/blob/f0fe8f5cd37fa0f4bca21cf07ee474557f00e853/2.jpeg" target="2.jpeg"></a>
 <body>
 <br>
 <body>  
-<p style="font-family:courier;">Photography’s origin has always been centered around one never ending debate. That is  whether it's considered a strictly mechanical form of technology or one’s truest reflection of artistic expression. It’s been debated for centuries, however it will never have one conclusive answer, because it is simply just an object we have decided its value for. Within my own practice of photographic work, I have taken this over played out debate and applied it to my ideology on the roller coaster turbulence that is addiction. Addiction within the confines of societal understanding can be categorized into two separate sparks of debate. The first argument, and most agreed upon universally, is the ugly. Arguments, depressive episodes, and zombie-like features seemingly take full control of somebody we once knew so near and dear to our heart. We see them as someone less, even if we recognize the struggles that had gotten them to this point. On the other end of the pentelgem, we are presented with the unspoken argument; that is our romanization. Euphoria, “The college days”, Escapism, are just a few of our modern terms that describe our line when it comes to what addiction can present itself as. It is socially okay, as long as you have glitter under your eye and you reach a specific social class. 
-	For my exhibition I took both sides of the photographical spectrum and addictions viewpoints and collided them into a collection of what these ideas would fester into for a visual appearance. The colors of the atmosphere that surrounds them is what determines their fate within the debate of ugly or romantic addict. As an addict myself, I find that my addiction festers as both a positive, colorful outlook on the world where it tethers my social life and sanity together. At the same time however it's dark and cruel, it fully engulfs me such as the darkness that takes over for sun in the depths of the forest. Sometimes the positivity overdoses my outlook into reality and the color bleeds into my perception of what is truly good or bad for me. While inherently being an addict isn’t something to strive for, it is a disease that is overlooked for what it does for the host. I am not here to demonize nor support addiction, simply to expose what it does for the addict, because simply choosing to stop something isn't black and white. Sometimes we find a community we don't want to stray from, sometimes it fills the void we’ve been looking for. Overall we are more than what we do and don't do, we are who we find ourselves to be and what we truly need for ourselves. Sometimes that means you must find your escape and simmer in it, view it, and cherish it for what it has given from you and reflect what it has taken from you. 
-
-
-Welcome to my own escape.</p>
+<p style="font-family:courier;">...Hello it's me Ava! I am twenty one year old photographer who loves all things colorful and interpersonal. My main focus in my work is the adaptation of color and how it affects the viewer, because the world is filled with nothing but its shiny saturation. I grew up on various islands in Maine surrounded by the ocean and all of the imagination one could hold in their mind. I like to believe that its carried through my work while staying true to the dark parts od my grown up life. I am a little influenced, or more so under the influence of what surrounds my daily life and I think that shines through with how I communicate and create. If you are an artist who loves an overdose of color with a little bit of existential crisis mixed in I believe we could get along quite nicely! It is a pleasure to meet you!  </p>
   
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ae07cc2ba4b6c721e903850d4b3fd5410549e23f/2.jpeg" alt="2.jpeg" width="900" height="800">
 
@@ -94,25 +90,16 @@ Cross Insurance Center Arena, Concession Manger, 2026-Present
 
 
 
-<h2 Pstyle="font-family:georgia;">Project Three: Moving Image</h2>
+<h2 Pstyle="font-family:georgia;">Ecaspism</h2>
 <html>
 <body>
-<p style="font-family:courier;"> Inspired by modern television aesthetics as well as personal experiences, I felt as though I had no other choice but to center it around something close to my heart, addiction. In the prime of the pandemic I discovered a TV show called, Euphoria. It centers around an assortment of teenagers who have various struggles with addiction, mental health and extreme trauma. It broke television records with its extremely realistic storytelling and new approach to a television show aesthetic. The atmosphere makes you feel as though you are experiencing first hand what it is like to take hard substance as well as feel the characters emotions through cool colors, glitter and a hypomatic vibe. I wanted to capture this vibe within my video. As someone who struggled with addiction in the past, I felt as though I could capture what it felt like to be deep in it by using home videos and artistic hypotonic videos. While I had big ideas for this project I definitely underestimated the amount of work it takes to create the exact vision within my mind. Starting off strong I was able to create a stable flow of clips that created a trippy atmosphere and felt as though you were experiencing these clips as flashes as memories. However I learned quite quickly that it takes a lot of time to create seamless transitions. I had a last minute idea to change the flow of the video, but if I could I would go back and haven taken the time to continue its original sequence. I added a home video at the end to represent the youthful innocence we all feel before we fall into these struggles. I would try to fit the last clip into the story's order and give it the same flashing vibe as the first half of the video.</p>
+<p style="font-family:courier;"> Photography’s origin has always been centered around one never ending debate. That is  whether it's considered a strictly mechanical form of technology or one’s truest reflection of artistic expression. It’s been debated for centuries, however it will never have one conclusive answer, because it is simply just an object we have decided its value for. Within my own practice of photographic work, I have taken this over played out debate and applied it to my ideology on the roller coaster turbulence that is addiction. Addiction within the confines of societal understanding can be categorized into two separate sparks of debate. The first argument, and most agreed upon universally, is the ugly. Arguments, depressive episodes, and zombie-like features seemingly take full control of somebody we once knew so near and dear to our heart. We see them as someone less, even if we recognize the struggles that had gotten them to this point. On the other end of the pentelgem, we are presented with the unspoken argument; that is our romanization. Euphoria, “The college days”, Escapism, are just a few of our modern terms that describe our line when it comes to what addiction can present itself as. It is socially okay, as long as you have glitter under your eye and you reach a specific social class. 
+	For my exhibition I took both sides of the photographical spectrum and addictions viewpoints and collided them into a collection of what these ideas would fester into for a visual appearance. The colors of the atmosphere that surrounds them is what determines their fate within the debate of ugly or romantic addict. As an addict myself, I find that my addiction festers as both a positive, colorful outlook on the world where it tethers my social life and sanity together. At the same time however it's dark and cruel, it fully engulfs me such as the darkness that takes over for sun in the depths of the forest. Sometimes the positivity overdoses my outlook into reality and the color bleeds into my perception of what is truly good or bad for me. While inherently being an addict isn’t something to strive for, it is a disease that is overlooked for what it does for the host. I am not here to demonize nor support addiction, simply to expose what it does for the addict, because simply choosing to stop something isn't black and white. Sometimes we find a community we don't want to stray from, sometimes it fills the void we’ve been looking for. Overall we are more than what we do and don't do, we are who we find ourselves to be and what we truly need for ourselves. Sometimes that means you must find your escape and simmer in it, view it, and cherish it for what it has given from you and reflect what it has taken from you. 
+
+
+Welcome to my own escape.</p>
 <html>
 <body>
-
-<iframe width="920" height="645" src="https://www.youtube.com/embed/u-mTXSqNa1U">
-</iframe>
-
-</body>
-</html>
-<h2 Pstyle="font-family:verdana;">Project Four: 3D Model</h2>
-
-<a href="https://drive.google.com/file/d/1bgcM-tYvSCtrz_wTKSYiRkjnioRgdUwO/view" target="_blank">Render File</a> 
-<br>
-<body>
-<br>
-</body>
 
 
 <img src="https://github.com/user-attachments/assets/bb3759c0-ef63-4389-bd31-f4b4bc055269/?raw=true" alt="mug 2" width="1100" height="900"> 
