@@ -109,8 +109,8 @@ Welcome to my own escape.</p>
 
 
 <img src="https://github.com/avaphils/avaphils.github.io/blob/0219513eb9a3b187285498209eba20e9a0d11704/FINAL%20WORK%20CORRECT%20SIZE/_MG_9266-Edit-2.png" alt="FINAL WORK CORRECT SIZE/_MG_9266-Edit-2.png" width="300" height="500"> 
-<img src="https://github.com/avaphils/avaphils.github.io/blob/6cbc839a4af2643f245c06f485685ff7a2b5328e/FINAL%20WORK%20CORRECT%20SIZE/_MG_9227-Edit-Edit.png" alt="FINAL WORK CORRECT SIZE/_MG_9227-Edit-Edit.png" width="800" height="1000">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/ff743356363a460fea9e8b9aba3ba6b93088db2c/FINAL%20WORK%20CORRECT%20SIZE/_MG_9138-Edit.png" alt="FINAL WORK CORRECT SIZE/_MG_9138-Edit.png" width="800" height="900">
+<img src="https://github.com/avaphils/avaphils.github.io/blob/6cbc839a4af2643f245c06f485685ff7a2b5328e/FINAL%20WORK%20CORRECT%20SIZE/_MG_9227-Edit-Edit.png" alt="FINAL WORK CORRECT SIZE/_MG_9227-Edit-Edit.png" width="500" height="300">
+<img src="https://github.com/avaphils/avaphils.github.io/blob/ff743356363a460fea9e8b9aba3ba6b93088db2c/FINAL%20WORK%20CORRECT%20SIZE/_MG_9138-Edit.png" alt="FINAL WORK CORRECT SIZE/_MG_9138-Edit.png" width="500" height="300">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/521ba2be022fe3671d0d726eacc4a166cb22ff85/_MG_9267-Edit-Edit.png" alt="_MG_9267-Edit-Edit.png" width="800" height="900">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/80d6112f60871065e885a01618d293a3739aa789/_MG_9231-Edit.png" alt="_MG_9231-Edit.png" width="800" height="900">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/e6138b98ef532cf7efc8af62a119d5749981057d/_MG_9223-Edit.png" alt="_MG_9223-Edit.png" width="800" height="900">
