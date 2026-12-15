@@ -33,7 +33,7 @@ body {
 <body>
 <html>
 <h2 Pstyle="font-family:verdana;">Artist Statement</h2>
-<a href="" target="2.jpeg">AI Illustrator File</a>
+<a href="https://github.com/avaphils/avaphils.github.io/blob/f0fe8f5cd37fa0f4bca21cf07ee474557f00e853/2.jpeg" target="2.jpeg"></a>
 <body>
 <br>
 <body>  
