@@ -60,6 +60,7 @@ body {
 <body>
 <p style="font-family:courier;">-----------Ava Philbrook---------------
 <br>
+	<br>
 ava.philbrookk@gmail.com | (207) 479 - 2073 
 <br>
 Education
