@@ -108,23 +108,23 @@ Welcome to my own escape.</p>
 <body>
 
 
-<img src="https://github.com/avaphils/avaphils.github.io/blob/fa7b20145fc8ac3ca1b283f13272c33e3938bdd6/_MG_9138-Edit.png" alt="_MG_9138-Edit.png" width="300" height="500"> 
-<img src="https://github.com/avaphils/avaphils.github.io/blob/4da1910f3078905f22f9a1c6b19db69b81d15e68/_MG_9266-Edit-2.png" alt="_MG_9266-Edit-2.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/e8c62082ae3d79d9dae4dbb25855ddbabb11448a/_MG_9227-Edit-Edit.png" alt="_MG_9227-Edit-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/521ba2be022fe3671d0d726eacc4a166cb22ff85/_MG_9267-Edit-Edit.png" alt="_MG_9267-Edit-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/80d6112f60871065e885a01618d293a3739aa789/_MG_9231-Edit.png" alt="_MG_9231-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/e6138b98ef532cf7efc8af62a119d5749981057d/_MG_9223-Edit.png" alt="_MG_9223-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/3d2ca3f744df8aebb4bd1b1c6e330571cac9ef02/_MG_9206-1.png" alt="_MG_9206-1.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/16b7e9b47db3b93600f96c0ee88aafb006ee34ae/_MG_9203-Edit-1.png" alt="_MG_9203-Edit-1.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/b2a84b95c395ffe83938b2a568c300d0ff195525/_MG_9197-Edit.png" alt="_MG_9197-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/cc0e60a26bfd5c926b77b16a5e7d7489add0eecc/_MG_9180-Edit.png" alt="_MG_9180-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/78d81b632ab1a5d2b48507849f03df492649718f/_MG_9163-1.png" alt="_MG_9163-1.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/bc089c4844b61f670ed4a62b6afae07a87cdc818/_MG_9153-Edit-2.png" alt="_MG_9153-Edit-2.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/1988548db3607c89ce4e40b817fad3ec6fb879eb/_MG_9142-Edit-2.png" alt="_MG_9142-Edit-2.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/c4450efad1b31281b26674eafa8364e79907ea51/_MG_9507-Edit.png" alt="_MG_9507-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/080961833de73d2d22b6f878d83a5c2e1c7c7ee2/_MG_9468-Edit-Edit.png" alt="_MG_9468-Edit-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/92f39adc4603d84b34a645fb9b942d531963dbe9/_MG_9422-Edit.png" alt="_MG_9422-Edit.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/9e29a2e59301c5b1f8f4a5c031117f5f311ff2f6/_MG_9178-1.png" alt="_MG_9178-1.png" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/84617a05682070eeb2240710690b4bb124b57800/_MG_9449-Edit.png" alt="_MG_9449-Edit.png" width="300" height="500">
+<img src="" alt="" width="300" height="500"> 
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src=" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
+<img src="" alt="" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/fc05043855535beb46b4b8e2e92a5c9ea2ec54fb/unnamed-2.jpg" alt="unnamed-2.jpg" width="800" height="1000">
 
