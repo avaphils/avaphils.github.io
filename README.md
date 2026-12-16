@@ -27,7 +27,7 @@ body {
 </div>
 <html>
 <head>
-<body style=""background-color:SlateBlue;">
+<body style="background-color:SlateBlue;"
 <head>
 <body>
 <body>
