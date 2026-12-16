@@ -123,7 +123,7 @@ Welcome to my own escape.</p>
 <img src="https://github.com/avaphils/avaphils.github.io/blob/4f423839776c700d1ef8d107f82cdbc52c185fe0/_MG_9266-Edit.jpg" alt="_MG_9266-Edit.jpg" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/6c62675d2260c733df8a699023f19b0859d9972c/_MG_9267-Edit-Edit.jpg" alt="_MG_9267-Edit-Edit.jpg" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/10b55966f11e5cd634fe3ed446db241438e433f0/_MG_9418-Edit-1.jpg" alt="_MG_9418-Edit-1.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/5761b8d4f97f481496d8c8d092157b6cef11d538/_MG_9422-Edit.jpg" alt="" width="300" height="500">
+<img src="https://github.com/avaphils/avaphils.github.io/blob/5761b8d4f97f481496d8c8d092157b6cef11d538/_MG_9422-Edit.jpg" alt="_MG_9422-Edit.jpg" width="300" height="500">
 <img src="" alt="" width="300" height="500">
 <img src="" alt="" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/fc05043855535beb46b4b8e2e92a5c9ea2ec54fb/unnamed-2.jpg" alt="unnamed-2.jpg" width="800" height="1000">
