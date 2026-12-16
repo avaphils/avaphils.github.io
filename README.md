@@ -109,24 +109,24 @@ Welcome to my own escape.</p>
 
 
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/9040c68d4bcc21f0155883f2cd26762f983acc66/_MG_9138-Edit.jpg" alt="_MG_9138-Edit.jpg" width="600" height="500"> 
-<img src="https://github.com/avaphils/avaphils.github.io/blob/38a41c16ad5a9e3a40f10c5689e9ddfea22357dd/_MG_9142-Edit-2.jpg" alt="_MG_9142-Edit-2.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/ac3d93b0cc05b26ca97333ec8d092bb7867312e7/_MG_9153-Edit-2.jpg" alt="_MG_9153-Edit-2.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/4a176d5e04fa4066cbc49fe67d4eaa64a86846d0/_MG_9163-1.jpg" alt="_MG_9163-1.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/78d87b16781ef5df71d3f58812e0e5ede1350712/_MG_9178-1.jpg" alt="_MG_9178-1.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/2d169fc960f9951aab32badb6b924f1135de2aa8/_MG_9180-Edit.jpg" alt="_MG_9180-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/0f72d4f2507ca52f92b5d0324e64f946c2904524/_MG_9197-Edit.jpg" alt="_MG_9197-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/ef28154c4b20006f8aa9e621092398a3c0fb2c9e/_MG_9203-Edit-1.jpg" alt="_MG_9203-Edit-1.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/10ddcec923a025908aed2211119809b378ed9f5c/_MG_9206-1.jpg" alt="_MG_9206-1.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/3cebf7461bf513d0d50252fd53d1558e9cfc095c/_MG_9223-Edit.jpg" alt="_MG_9223-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/15320be4b33cdd6e60d33bcd86189744f3f3e594/_MG_9227-Edit-Edit.jpg" alt="_MG_9227-Edit-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/babe4b07d569d43258f8913451653f191bb84692/_MG_9231-Edit.jpg" alt="_MG_9231-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/4f423839776c700d1ef8d107f82cdbc52c185fe0/_MG_9266-Edit.jpg" alt="_MG_9266-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/6c62675d2260c733df8a699023f19b0859d9972c/_MG_9267-Edit-Edit.jpg" alt="_MG_9267-Edit-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/10b55966f11e5cd634fe3ed446db241438e433f0/_MG_9418-Edit-1.jpg" alt="_MG_9418-Edit-1.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/5761b8d4f97f481496d8c8d092157b6cef11d538/_MG_9422-Edit.jpg" alt="_MG_9422-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/bd67c96bce74e94da66420b69d91ac662c236d97/_MG_9449-Edit.jpg" alt="_MG_9449-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/c41fdb9232c22459ebfdcf807b22d28174e6bed5/_MG_9468-Edit-Edit.jpg" alt="_MG_9468-Edit-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/69af775f4c4feb61ecec87a4c7978bef7926c46b/_MG_9481-Edit-2.jpg" alt="_MG_9481-Edit-2.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/b191fadfc36242d83c850629d3c6cadd07608f17/_MG_9507-Edit.jpg" alt="_MG_9507-Edit.jpg" width="300" height="500">
-<img src="https://github.com/avaphils/avaphils.github.io/blob/fc05043855535beb46b4b8e2e92a5c9ea2ec54fb/unnamed-2.jpg" alt="unnamed-2.jpg" width="800" height="1000">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/38a41c16ad5a9e3a40f10c5689e9ddfea22357dd/_MG_9142-Edit-2.jpg" alt="_MG_9142-Edit-2.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ac3d93b0cc05b26ca97333ec8d092bb7867312e7/_MG_9153-Edit-2.jpg" alt="_MG_9153-Edit-2.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/4a176d5e04fa4066cbc49fe67d4eaa64a86846d0/_MG_9163-1.jpg" alt="_MG_9163-1.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/78d87b16781ef5df71d3f58812e0e5ede1350712/_MG_9178-1.jpg" alt="_MG_9178-1.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/2d169fc960f9951aab32badb6b924f1135de2aa8/_MG_9180-Edit.jpg" alt="_MG_9180-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/0f72d4f2507ca52f92b5d0324e64f946c2904524/_MG_9197-Edit.jpg" alt="_MG_9197-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ef28154c4b20006f8aa9e621092398a3c0fb2c9e/_MG_9203-Edit-1.jpg" alt="_MG_9203-Edit-1.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/10ddcec923a025908aed2211119809b378ed9f5c/_MG_9206-1.jpg" alt="_MG_9206-1.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/3cebf7461bf513d0d50252fd53d1558e9cfc095c/_MG_9223-Edit.jpg" alt="_MG_9223-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io//15320be4b33cdd6e60d33bcd86189744f3f3e594/_MG_9227-Edit-Edit.jpg" alt="_MG_9227-Edit-Edit.jpg" width="300" height="500">
+<img src="hhttps://raw.githubusercontent.com/avaphils/avaphils.github.io/babe4b07d569d43258f8913451653f191bb84692/_MG_9231-Edit.jpg" alt="_MG_9231-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/4f423839776c700d1ef8d107f82cdbc52c185fe0/_MG_9266-Edit.jpg" alt="_MG_9266-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/6c62675d2260c733df8a699023f19b0859d9972c/_MG_9267-Edit-Edit.jpg" alt="_MG_9267-Edit-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/10b55966f11e5cd634fe3ed446db241438e433f0/_MG_9418-Edit-1.jpg" alt="_MG_9418-Edit-1.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/5761b8d4f97f481496d8c8d092157b6cef11d538/_MG_9422-Edit.jpg" alt="_MG_9422-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/bd67c96bce74e94da66420b69d91ac662c236d97/_MG_9449-Edit.jpg" alt="_MG_9449-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/c41fdb9232c22459ebfdcf807b22d28174e6bed5/_MG_9468-Edit-Edit.jpg" alt="_MG_9468-Edit-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/69af775f4c4feb61ecec87a4c7978bef7926c46b/_MG_9481-Edit-2.jpg" alt="_MG_9481-Edit-2.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/b191fadfc36242d83c850629d3c6cadd07608f17/_MG_9507-Edit.jpg" alt="_MG_9507-Edit.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/fc05043855535beb46b4b8e2e92a5c9ea2ec54fb/unnamed-2.jpg" alt="unnamed-2.jpg" width="800" height="1000">
 
