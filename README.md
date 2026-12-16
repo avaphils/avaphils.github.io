@@ -116,7 +116,7 @@ Welcome to my own escape.</p>
 <img src="https://github.com/avaphils/avaphils.github.io/blob/2d169fc960f9951aab32badb6b924f1135de2aa8/_MG_9180-Edit.jpg" alt="_MG_9180-Edit.jpg" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/0f72d4f2507ca52f92b5d0324e64f946c2904524/_MG_9197-Edit.jpg" alt="_MG_9197-Edit.jpg" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/ef28154c4b20006f8aa9e621092398a3c0fb2c9e/_MG_9203-Edit-1.jpg" alt="_MG_9203-Edit-1.jpg" width="300" height="500">
-<img src="" alt="" width="300" height="500">
+<img src="https://github.com/avaphils/avaphils.github.io/blob/10ddcec923a025908aed2211119809b378ed9f5c/_MG_9206-1.jpg" alt="" width="300" height="500">
 <img src="" alt="" width="300" height="500">
 <img src="" alt="" width="300" height="500">
 <img src="" alt="" width="300" height="500">
