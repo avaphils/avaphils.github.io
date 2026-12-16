@@ -112,11 +112,11 @@ Welcome to my own escape.</p>
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/38a41c16ad5a9e3a40f10c5689e9ddfea22357dd/_MG_9142-Edit-2.jpg" alt="_MG_9142-Edit-2.jpg" width="300" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/0f72d4f2507ca52f92b5d0324e64f946c2904524/_MG_9197-Edit.jpg" alt="_MG_9197-Edit.jpg" width="600" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/4a176d5e04fa4066cbc49fe67d4eaa64a86846d0/_MG_9163-1.jpg" alt="_MG_9163-1.jpg" width="600" height="500">
-<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/78d87b16781ef5df71d3f58812e0e5ede1350712/_MG_9178-1.jpg" alt="_MG_9178-1.jpg" width="600" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/10ddcec923a025908aed2211119809b378ed9f5c/_MG_9206-1.jpg" alt="_MG_9206-1.jpg" width="300" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/2d169fc960f9951aab32badb6b924f1135de2aa8/_MG_9180-Edit.jpg" alt="_MG_9180-Edit.jpg" width="600" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ac3d93b0cc05b26ca97333ec8d092bb7867312e7/_MG_9153-Edit-2.jpg" alt="_MG_9153-Edit-2.jpg" width="600" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/ef28154c4b20006f8aa9e621092398a3c0fb2c9e/_MG_9203-Edit-1.jpg" alt="_MG_9203-Edit-1.jpg" width="300" height="500">
-<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/10ddcec923a025908aed2211119809b378ed9f5c/_MG_9206-1.jpg" alt="_MG_9206-1.jpg" width="300" height="500">
+<img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/78d87b16781ef5df71d3f58812e0e5ede1350712/_MG_9178-1.jpg" alt="_MG_9178-1.jpg" width="600" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/3cebf7461bf513d0d50252fd53d1558e9cfc095c/_MG_9223-Edit.jpg" alt="_MG_9223-Edit.jpg" width="600" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io//15320be4b33cdd6e60d33bcd86189744f3f3e594/_MG_9227-Edit-Edit.jpg" alt="_MG_9227-Edit-Edit.jpg" width="300" height="500">
 <img src="https://raw.githubusercontent.com/avaphils/avaphils.github.io/babe4b07d569d43258f8913451653f191bb84692/_MG_9231-Edit.jpg" alt="_MG_9231-Edit.jpg" width="600" height="500">
