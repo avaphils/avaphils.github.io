@@ -62,7 +62,7 @@ body {
 </html>
 
 
-<h2 Pstyle="font-family:verdana;">CV</h2>
+<h1 Pstyle="font-family:verdana;">CV</h1>
  
 
 <body>
