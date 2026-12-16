@@ -63,17 +63,17 @@ body {
 	<br>
 ava.philbrookk@gmail.com | (207) 479 - 2073 
 <br>
-<h2>Education</h2>
+<h3>Education</h3>
 <br>	
 Bachelor of Arts (B.A), Art and Entrepreneurship Studies, Photography and Digital Art, University of Southern Maine, 2027
 <br>
-<h2>Awards</h2>
+<h3>Awards</h3>
 <br>
 University of Southern Maine, Deans List, 2024-2026
 <br>
 Worthington Scholarship, 2023-2027
 <br>
-<h2>Exhibitions</h2>
+<h3>Exhibitions</h3>
 <br>
 “PinHoles” MDI High School, 
 	<br>
@@ -81,7 +81,7 @@ The 2026 USM Juried Show, Gorham ME, 2026
 	<br>
 “Spooky, Scary Collections”, Osher Map Library, Portland ME,2026
 <br>
-<h2>Jobs</h2>
+<h3>Jobs</h3>
 <br>
 The 1932 Criterion Theatre, House Manager, 2021-Present
 	<br>
