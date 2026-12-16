@@ -1,6 +1,4 @@
 
-</body>
-</html>
 <html lang="en">
 <head>
 <title>CSS Website Layout</title>
