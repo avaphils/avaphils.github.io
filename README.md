@@ -65,7 +65,7 @@ body {
 	<br>
 ava.philbrookk@gmail.com | (207) 479 - 2073 
 <br>
-<h3>Education</h3>
+class="thicker"<h3>Education</h3>
 <br>	
 Bachelor of Arts (B.A), Art and Entrepreneurship Studies, Photography and Digital Art, University of Southern Maine, 2027
 <br>
