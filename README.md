@@ -123,8 +123,7 @@ Welcome to my own escape.</p>
 <img src="https://github.com/avaphils/avaphils.github.io/blob/1988548db3607c89ce4e40b817fad3ec6fb879eb/_MG_9142-Edit-2.png" alt="_MG_9142-Edit-2.png" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/c4450efad1b31281b26674eafa8364e79907ea51/_MG_9507-Edit.png" alt="_MG_9507-Edit.png" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/7fefb44c83fbb29dc124838a9b27d0606597e272/_MG_9468-Edit-Edit.png" alt=_MG_9468-Edit-Edit.png width="300" height="500">
-
-<img src="https://github.com/avaphils/avaphils.github.io/blob/84617a05682070eeb2240710690b4bb124b57800/_MG_9449-Edit.png" alt="_MG_9449-Edit.png" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/92f39adc4603d84b34a645fb9b942d531963dbe9/_MG_9422-Edit.png" alt="_MG_9422-Edit.png" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/9e29a2e59301c5b1f8f4a5c031117f5f311ff2f6/_MG_9178-1.png" alt="_MG_9178-1.png" width="300" height="500">
 <img src="https://github.com/avaphils/avaphils.github.io/blob/fc05043855535beb46b4b8e2e92a5c9ea2ec54fb/unnamed-2.jpg" alt="unnamed-2.jpg" width="800" height="900">
+<img src="https://github.com/avaphils/avaphils.github.io/blob/84617a05682070eeb2240710690b4bb124b57800/_MG_9449-Edit.png" alt="_MG_9449-Edit.png" width="300" height="500">
